@@ -28,7 +28,7 @@ _Link checked 01.01.2018_
 
 11a. Barnes Jewish
 
-11b. Mayo Clinic Phoenix
+11b. Mayo Clinic (Phoenix)
 
 13. Northwestern Memorial Hospital
 
