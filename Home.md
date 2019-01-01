@@ -6,3 +6,6 @@ Below are the hospitals (in order) and a link to the hospital's machine-readable
 
 1. [Mayo Clinic (Minnesota)](https://www.mayoclinic.org/-/media/kcms/gbs/patient-consumer/documents/2018/11/26/13/52/rochester-nominal.csv?la=en&hash=2EB2DC7F0B6E4B17699741C90633C826AE7216EE)
 Link checked 01.01.2018
+
+2. [Cleveland Clinic](https://my.clevelandclinic.org/-/scassets/files/org/patients-visitors/comprehensive-charges/cleveland-clinic-main-campus-charges.ashx)
+Link checked 01.01.2018
