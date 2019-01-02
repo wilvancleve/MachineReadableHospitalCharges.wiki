@@ -45,9 +45,10 @@ _Unable to find this data on publicly available website on 01.02.2019_
 _Links checked 01.02.2019_
 
 9. Stanford Hospital
-* [Webpage]() 
-* [Data]()  
-_Links not yet entered_
+* [Webpage](https://stanfordhealthcare.org/for-patients-visitors/pricing-transparency.html) 
+* [Data](https://oshpd.ca.gov/ml/v1/resources/document?rs:path=\Data-And-Reports\Chargemaster\2018\Stanford%20University%20Hospital\106430905_CDM_All_2018.xlsx)  
+_Note: link to data is from California state OSHPD_  
+_Links checked 01.02.2019_
 
 10. New York Presbyterian
 * [Webpage]() 
