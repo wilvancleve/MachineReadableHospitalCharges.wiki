@@ -90,9 +90,9 @@ _Links not yet entered_
 _Links not yet entered_
 
 18. Mount Sinai Hospital
-* [Webpage]() 
+* [Webpage](https://www.mountsinai.org/about/insurance/msh) 
 * [Data]()  
-_Links not yet entered_
+_On 01.02.2019: No link to data available. "Hospitals are required by law to make available information about their standard charges for the items and services they provide. This information can be obtained by calling (212) 731-3600 or writing to the Hospital’s Patient Financial Services Department at One Gustave L. Levy Place, Box. 6000, New York, NY 10029."_
 
 19. Duke University Hospital
 * [Webpage](https://www.dukehealth.org/paying-for-care/what-duke-charges-services) 
