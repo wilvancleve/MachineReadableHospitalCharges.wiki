@@ -4,15 +4,16 @@ We'll start this project by identifying the top 20 hospitals in the US according
 
 Below are the hospitals (in order) and a link to the hospital's machine-readable data (if available) and the date the link was last added to the wiki.
 
-1. [Mayo Clinic (Minnesota)](https://www.mayoclinic.org/-/media/kcms/gbs/patient-consumer/documents/2018/11/26/13/52/rochester-nominal.csv?la=en&hash=2EB2DC7F0B6E4B17699741C90633C826AE7216EE)
+1. [Mayo Clinic Hospital (Minnesota) Webpage]()
+[Mayo Clinic (Minnesota) Data](https://www.mayoclinic.org/-/media/kcms/gbs/patient-consumer/documents/2018/11/26/13/52/rochester-nominal.csv?la=en&hash=2EB2DC7F0B6E4B17699741C90633C826AE7216EE)
 _Link checked 01.01.2018_
 
 2. [Cleveland Clinic](https://my.clevelandclinic.org/-/scassets/files/org/patients-visitors/comprehensive-charges/cleveland-clinic-main-campus-charges.ashx)
 _Link checked 01.01.2018_
 
-3. Johns Hopkins Hospital
+3. [Johns Hopkins Hospital](https://www.hopkinsmedicine.org/patient_care/billing-insurance/billing/_docs/fee-schedule-summary-jhh.xls)
 
-4. Massachusetts General Hospital 
+4. [Massachusetts General Hospital](https://www.partners.org/Assets/Documents/For-Patients/Financial-Assistance-Billing/Hospital-Charges/MGH-Standard-Charges.zip)
 
 5. University of Michigan Ann Arbor 
 
