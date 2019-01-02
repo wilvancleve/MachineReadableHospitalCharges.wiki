@@ -7,7 +7,7 @@ Below are the hospitals (in order) and a link to the hospital's machine-readable
 1. Mayo Clinic Hospital (Minnesota)
 * [Webpage](https://www.mayoclinic.org/patient-visitor-guide/billing-insurance/price-estimates/chargemaster)
 * [Data](https://www.mayoclinic.org/-/media/kcms/gbs/patient-consumer/documents/2018/11/26/13/52/rochester-nominal.csv?la=en&hash=2EB2DC7F0B6E4B17699741C90633C826AE7216EE)  
-_Links checked 01.02.2018_
+_Links checked 01.02.2019_
 
 2. Cleveland Clinic
 * [Webpage](https://my.clevelandclinic.org/patients/billing-insurance/comprehensive-hospital-charges)
@@ -37,7 +37,7 @@ _Links checked 01.02.2019_
 7. UCLA Medical Center
 * [Webpage]() 
 * [Data]()  
-_Links not yet entered_
+_Unable to find this data on publicly available website on 01.02.2019_
 
 8. Cedars-Sinai
 * [Webpage]() 
