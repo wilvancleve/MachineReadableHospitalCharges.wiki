@@ -85,9 +85,12 @@ _Links not yet entered_
 _Links not yet entered_
 
 17. Vanderbilt University Medical Cemnter
-* [Webpage]() 
-* [Data]()  
-_Links not yet entered_
+* [Webpage](https://finance.vumc.org/chargemaster/) 
+* [Drugs](https://finance.vumc.org/assets/pub/chargemaster/Drugs.csv)  
+* [Supplies](https://finance.vumc.org/assets/pub/chargemaster/Supplies.csv)  
+* [Hospital Procedure and Charges](https://finance.vumc.org/assets/pub/chargemaster/All%20Other%20Charges.csv)  
+* [DRG Average](https://finance.vumc.org/assets/pub/chargemaster/MSDRG.csv)  
+_Links checked 01.02.2019; Requires provision of valid email address to access_
 
 18. Mount Sinai Hospital
 * [Webpage](https://www.mountsinai.org/about/insurance/msh) 
