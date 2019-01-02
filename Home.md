@@ -80,9 +80,18 @@ _Links not yet entered_
 _Links not yet entered_
 
 15b. UPMC Presbyterian Shadyside
-* [Webpage]() 
+* [Webpage](https://www.upmc.com/patients-visitors/paying-bill/services) 
 * [Data]()  
-_Links not yet entered_
+_On 01.02.2019: No link to data available. "Upon written request, the UPMC Charge Description Master (CDM) file for each hospital will be available for review on-site at the hospital to which the CDM file applies, or at the Corporate Revenue Cycle office in Pittsburgh. Individuals who wish to review a UPMC CDM file must contact the Director of Charge Management in writing to request an appointment, and must specify the hospital CDM file(s) being requested. UPMC will provide read-only access to the CDM file for review on-site during the scheduled appointment.
+
+Appointments to view a CDM File can be scheduled Monday – Friday between the hours of 9 a.m. and 5 p.m.
+
+Requests for Charge Description Master file review can be sent to:
+
+UPMC Hospital CDM Review Requests
+c/o Director of Charge Management
+2 Hot Metal Street
+Pittsburgh, PA 15203"_
 
 17. Vanderbilt University Medical Cemnter
 * [Webpage](https://finance.vumc.org/chargemaster/) 
