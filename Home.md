@@ -10,7 +10,7 @@ _Link checked 01.01.2018_
 2. [Cleveland Clinic](https://my.clevelandclinic.org/-/scassets/files/org/patients-visitors/comprehensive-charges/cleveland-clinic-main-campus-charges.ashx)
 _Link checked 01.01.2018_
 
-3. John's Hopkins Hospital
+3. Johns Hopkins Hospital
 
 4. Massachusetts General Hospital 
 
