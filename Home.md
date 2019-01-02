@@ -12,17 +12,17 @@ _Links checked 01.02.2018_
 2. Cleveland Clinic
 * [Webpage](https://my.clevelandclinic.org/patients/billing-insurance/comprehensive-hospital-charges)
 * [Data](https://my.clevelandclinic.org/-/scassets/files/org/patients-visitors/comprehensive-charges/cleveland-clinic-main-campus-charges.ashx)  
-_Links checked 01.02.2018_
+_Links checked 01.02.2019_
 
 3. [Johns Hopkins Hospital](https://www.hopkinsmedicine.org/patient_care/billing-insurance/billing/_docs/fee-schedule-summary-jhh.xls)
 * [Webpage](https://www.hopkinsmedicine.org/patient_care/billing-insurance/billing/charges-fees.html)
 * [Data](https://www.hopkinsmedicine.org/patient_care/billing-insurance/billing/_docs/fee-schedule-summary-jhh.xls)  
-_Links checked 01.02.2018_
+_Links checked 01.02.2019_
 
 4. Masschusetts General Hospital
 * [Webpage](https://www.partners.org/for-patients/Patient-Billing-Financial-Assistance/Hospital-Charge-Listing.aspx) 
 * [Data](https://www.partners.org/Assets/Documents/For-Patients/Financial-Assistance-Billing/Hospital-Charges/MGH-Standard-Charges.zip)  
-_Links checked 01.02.2018_
+_Links checked 01.02.2019_
 
 5. University of Michigan Ann Arbor
 * [Webpage]() 
@@ -100,6 +100,7 @@ _Links not yet entered_
 _Links not yet entered_
 
 20. Brigham and Women's Hospital
-* [Webpage]() 
-* [Data]()  
-_Links not yet entered_
+* [Webpage](https://www.brighamandwomens.org/patients-and-families/patients/insurance-billing-payment) 
+* [Webpage ALL Partners](https://www.partners.org/for-patients/Patient-Billing-Financial-Assistance/Hospital-Charge-Listing.aspx) 
+* [Data](https://www.partners.org/Assets/Documents/For-Patients/Financial-Assistance-Billing/Hospital-Charges/BWH-Standard-Charges.zip)  
+_Links check 1.2.2019_
