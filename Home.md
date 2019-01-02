@@ -13,7 +13,9 @@ _Link checked 01.01.2018_
 
 3. [Johns Hopkins Hospital](https://www.hopkinsmedicine.org/patient_care/billing-insurance/billing/_docs/fee-schedule-summary-jhh.xls)
 
-4. [Massachusetts General Hospital](https://www.partners.org/Assets/Documents/For-Patients/Financial-Assistance-Billing/Hospital-Charges/MGH-Standard-Charges.zip)
+4. Masschusetts General Hospital
+* [Webpage](https://www.partners.org/for-patients/Patient-Billing-Financial-Assistance/Hospital-Charge-Listing.aspx) 
+* [Data](https://www.partners.org/Assets/Documents/For-Patients/Financial-Assistance-Billing/Hospital-Charges/MGH-Standard-Charges.zip)
 
 5. University of Michigan Ann Arbor 
 
