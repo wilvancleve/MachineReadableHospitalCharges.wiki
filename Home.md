@@ -51,14 +51,15 @@ _Note: link to data is from California state OSHPD_
 _Links checked 01.02.2019_
 
 10. New York Presbyterian
-* [Webpage]() 
-* [Data]()  
-_Links not yet entered_
+* [Webpage](https://www.nyp.org/patients-and-visitors/paying-for-care) 
+* [Data](https://www.nyp.org/documents/payingforcare/NewYork-Presbyterian-Hospital-Standard-Charges-2019.xlsx)  
+_Links checked 01.02.2019_
 
 11a. Barnes Jewish
-* [Webpage]() 
-* [Data]()  
-_Links not yet entered_
+* [Webpage](https://www.bjc.org/For-Patients-Billing-Visitors/Financial-Assistance-Resources/BJC-Hospital-Standard-Charges) 
+* [Data](http://search.hospitalpriceindex.com/hospital/Barnes-Jewish-Hospital/5359)  
+_Links checked 01.02.2019_  
+_Note : this is not machine readable_
 
 11b. Mayo Clinic (Phoenix)
 * [Webpage]() 
