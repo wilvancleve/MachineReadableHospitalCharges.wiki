@@ -6,100 +6,100 @@ Below are the hospitals (in order) and a link to the hospital's machine-readable
 
 1. Mayo Clinic Hospital (Minnesota)
 * [Webpage](https://www.mayoclinic.org/patient-visitor-guide/billing-insurance/price-estimates/chargemaster)
-* [Data](https://www.mayoclinic.org/-/media/kcms/gbs/patient-consumer/documents/2018/11/26/13/52/rochester-nominal.csv?la=en&hash=2EB2DC7F0B6E4B17699741C90633C826AE7216EE)
+* [Data](https://www.mayoclinic.org/-/media/kcms/gbs/patient-consumer/documents/2018/11/26/13/52/rochester-nominal.csv?la=en&hash=2EB2DC7F0B6E4B17699741C90633C826AE7216EE)  
 _Links checked 01.02.2018_
 
 2. Cleveland Clinic
 * [Webpage](https://my.clevelandclinic.org/patients/billing-insurance/comprehensive-hospital-charges)
-* [Data](https://my.clevelandclinic.org/-/scassets/files/org/patients-visitors/comprehensive-charges/cleveland-clinic-main-campus-charges.ashx)
+* [Data](https://my.clevelandclinic.org/-/scassets/files/org/patients-visitors/comprehensive-charges/cleveland-clinic-main-campus-charges.ashx)  
 _Links checked 01.02.2018_
 
 3. [Johns Hopkins Hospital](https://www.hopkinsmedicine.org/patient_care/billing-insurance/billing/_docs/fee-schedule-summary-jhh.xls)
 * [Webpage](https://www.hopkinsmedicine.org/patient_care/billing-insurance/billing/charges-fees.html)
-* [Data](https://www.hopkinsmedicine.org/patient_care/billing-insurance/billing/_docs/fee-schedule-summary-jhh.xls)
+* [Data](https://www.hopkinsmedicine.org/patient_care/billing-insurance/billing/_docs/fee-schedule-summary-jhh.xls)  
 _Links checked 01.02.2018_
 
 4. Masschusetts General Hospital
 * [Webpage](https://www.partners.org/for-patients/Patient-Billing-Financial-Assistance/Hospital-Charge-Listing.aspx) 
-* [Data](https://www.partners.org/Assets/Documents/For-Patients/Financial-Assistance-Billing/Hospital-Charges/MGH-Standard-Charges.zip)
+* [Data](https://www.partners.org/Assets/Documents/For-Patients/Financial-Assistance-Billing/Hospital-Charges/MGH-Standard-Charges.zip)  
 _Links checked 01.02.2018_
 
 5. University of Michigan Ann Arbor
 * [Webpage]() 
-* [Data]() 
+* [Data]()   
 _Links not yet entered_
 
 6. UCSF Medical Center
 * [Webpage]() 
-* [Data]() 
+* [Data]()   
 _Links not yet entered_
 
 7. UCLA Medical Center
 * [Webpage]() 
-* [Data]() 
+* [Data]()  
 _Links not yet entered_
 
 8. Cedars-Sinai
 * [Webpage]() 
-* [Data]() 
+* [Data]()  
 _Links not yet entered_
 
 9. Stanford Hospital
 * [Webpage]() 
-* [Data]() 
+* [Data]()  
 _Links not yet entered_
 
 10. New York Presbyterian
 * [Webpage]() 
-* [Data]() 
+* [Data]()  
 _Links not yet entered_
 
 11a. Barnes Jewish
 * [Webpage]() 
-* [Data]() 
+* [Data]()  
 _Links not yet entered_
 
 11b. Mayo Clinic (Phoenix)
 * [Webpage]() 
-* [Data]() 
+* [Data]()  
 _Links not yet entered_
 
 13. Northwestern Memorial Hospital
 * [Webpage]() 
-* [Data]() 
+* [Data]()  
 _Links not yet entered_
 
 14. University of Pennsylvania - Penn Presbyterian
 * [Webpage]() 
-* [Data]() 
+* [Data]()  
 _Links not yet entered_
  
 15a. NYU Langone
 * [Webpage]() 
-* [Data]() 
+* [Data]()  
 _Links not yet entered_
 
 15b. UPMC Presbyterian Shadyside
 * [Webpage]() 
-* [Data]() 
+* [Data]()  
 _Links not yet entered_
 
 17. Vanderbilt University Medical Cemnter
 * [Webpage]() 
-* [Data]() 
+* [Data]()  
 _Links not yet entered_
 
 18. Mount Sinai Hospital
 * [Webpage]() 
-* [Data]() 
+* [Data]()  
 _Links not yet entered_
 
 19. Duke University Hospital
 * [Webpage]() 
-* [Data]() 
+* [Data]()  
 _Links not yet entered_
 
 20. Brigham and Women's Hospital
 * [Webpage]() 
-* [Data]() 
+* [Data]()  
 _Links not yet entered_
