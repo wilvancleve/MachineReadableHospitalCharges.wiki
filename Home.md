@@ -62,24 +62,25 @@ _Links checked 01.02.2019_
 _Note : this is not machine readable_
 
 11b. Mayo Clinic (Phoenix)
-* [Webpage]() 
-* [Data]()  
-_Links not yet entered_
+* [Webpage](https://www.mayoclinic.org/patient-visitor-guide/billing-insurance/price-estimates/chargemaster) 
+* [Data](https://www.mayoclinic.org/-/media/kcms/gbs/patient-consumer/documents/2018/11/26/13/51/arizona-nominal.csv?la=en&hash=BA6493425895A750837F395AB60994E2D2A5AFBA)  
+_Links checked 01.02.2019_  
 
 13. Northwestern Memorial Hospital
-* [Webpage]() 
-* [Data]()  
-_Links not yet entered_
+* [Webpage](https://www.nm.org/locations/northwestern-memorial-hospital) 
+* [Data](https://www.nm.org/-/media/Northwestern/Resources/patients-and-visitors/billing-and-insurance/northwestern-memorial-hospital.xlsx?la=en)  
+_Links checked 01.02.2019_  
 
 14. University of Pennsylvania - Penn Presbyterian
-* [Webpage]() 
-* [Data]()  
-_Links not yet entered_
+* [Webpage](https://www.pennmedicine.org/for-patients-and-visitors/patient-information/insurance-and-billing/financial-transparency/financial-transparency-for-penn-presbyterian-medical-center) 
+* [Data](https://www.pennmedicine.org/-/media/documents%20and%20audio/non%20patient%20instructions/health%20system/ppmc_cdm_121818.ashx?la=en)  
+_Links checked 01.02.2019_ 
  
 15a. NYU Langone
-* [Webpage]() 
-* [Data]()  
-_Links not yet entered_
+* [Webpage](https://med.nyu.edu/standard-charges/) 
+* [Data](https://med.nyu.edu/standard-charges/webform_protected_file/-7-zf_Nwb9mag6CMDnqEXjEKI54wulQNOcmmtNvXGRc/download)  
+_Note : Email must be entered to download_  
+_Links checked 01.02.2019_ 
 
 15b. UPMC Presbyterian Shadyside
 * [Webpage](https://www.upmc.com/patients-visitors/paying-bill/services) 
