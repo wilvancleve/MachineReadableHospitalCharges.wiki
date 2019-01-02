@@ -15,8 +15,8 @@ _Links checked 01.02.2018_
 _Links checked 01.02.2018_
 
 3. [Johns Hopkins Hospital](https://www.hopkinsmedicine.org/patient_care/billing-insurance/billing/_docs/fee-schedule-summary-jhh.xls)
-[Webpage](https://www.hopkinsmedicine.org/patient_care/billing-insurance/billing/charges-fees.html)
-[Data](https://www.hopkinsmedicine.org/patient_care/billing-insurance/billing/_docs/fee-schedule-summary-jhh.xls)
+* [Webpage](https://www.hopkinsmedicine.org/patient_care/billing-insurance/billing/charges-fees.html)
+* [Data](https://www.hopkinsmedicine.org/patient_care/billing-insurance/billing/_docs/fee-schedule-summary-jhh.xls)
 _Links checked 01.02.2018_
 
 4. Masschusetts General Hospital
