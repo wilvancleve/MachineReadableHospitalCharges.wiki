@@ -95,12 +95,12 @@ _Links not yet entered_
 _Links not yet entered_
 
 19. Duke University Hospital
-* [Webpage]() 
-* [Data]()  
-_Links not yet entered_
+* [Webpage](https://www.dukehealth.org/paying-for-care/what-duke-charges-services) 
+* [Data](https://www.dukehealth.org/sites/default/files/duh_compliant_cy19.xlsx)  
+_Links checked 01.02.2019_
 
 20. Brigham and Women's Hospital
 * [Webpage](https://www.brighamandwomens.org/patients-and-families/patients/insurance-billing-payment) 
 * [Webpage ALL Partners](https://www.partners.org/for-patients/Patient-Billing-Financial-Assistance/Hospital-Charge-Listing.aspx) 
 * [Data](https://www.partners.org/Assets/Documents/For-Patients/Financial-Assistance-Billing/Hospital-Charges/BWH-Standard-Charges.zip)  
-_Links check 1.2.2019_
+_Links checked 01.02.2019_
