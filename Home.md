@@ -25,8 +25,8 @@ _Links checked 01.02.2019_
 _Links checked 01.02.2019_
 
 5. University of Michigan Ann Arbor
-* [Webpage]() 
-* [Data]()   
+* [Webpage](https://www.uofmhealth.org/michigan-medicine-standard-charges) 
+* [Data](http://www.med.umich.edu/pdf/price-transparency/PUBLISH-STANDARD-CHARGES.xlsx)   
 _Links not yet entered_
 
 6. UCSF Medical Center
