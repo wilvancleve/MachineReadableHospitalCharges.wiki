@@ -40,8 +40,8 @@ _Links checked 01.02.2019_
 _Unable to find this data on publicly available website on 01.02.2019_
 
 8. Cedars-Sinai
-* [Webpage]() 
-* [Data]()  
+* [Webpage](https://www.cedars-sinai.org/billing-insurance.html) 
+* [Data](https://www.cedars-sinai.org/content/dam/cedars-sinai/billing-insurance/documents/Cedars-Sinai-Charge-Description-Master.xlsx)  
 _Links not yet entered_
 
 9. Stanford Hospital
